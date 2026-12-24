@@ -1,0 +1,6 @@
+platform,asset_type,name,symbol_or_isin,quantity_or_units,avg_cost_or_nav,invested_amount,sip_monthly,notes
+Angel One,Stock,Example Ltd,EXAMPLE,10,500,5000,0,Replace with real holding
+Angel One,Gold ETF,Example Gold ETF,EXAMPLEGOLD,20,60,1200,0,
+Angel One,Mutual Fund,Example Index Fund Direct Growth,INF000000000,100.5,120,12060,2000,
+MF Central,Mutual Fund,HDFC Flexi Cap Fund,INF000000001,50.25,1800,90450,5000,Third-party agent
+Bank,Cash,Savings account balance,,1,0,0,0,Update monthly

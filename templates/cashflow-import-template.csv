@@ -1,0 +1,5 @@
+date,type,category,description,amount,account
+2026-12-01,Income,Salary/Business,Monthly income,0,Bank
+2026-12-05,Expense,Rent/Home,Rent or home expense,0,Bank
+2026-12-10,Investment,SIP,Mutual fund SIP,0,Bank
+2026-12-15,Expense,Food/Travel,Monthly spends,0,Bank
