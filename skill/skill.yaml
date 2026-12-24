@@ -1,0 +1,8 @@
+name: "personal_finance_dashboard"
+title: "Personal Finance Dashboard and Market Briefing"
+description: "Build and maintain a personal investment dashboard from broker, fund and bank statements with clearly labelled live and imported data, and use it for portfolio reviews, allocation and tax checks, and a daily market briefing with a committed verdict."
+category: "Finance"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

@@ -20,7 +20,9 @@ Design principles: a few decision numbers and one verdict line on the home scree
 
 ## Repository contents
 
-- `docs/BLUEPRINT.md` — full product blueprint: data sources, consultant engine, scanner, daily rhythm, privacy rules.
+- `docs/BLUEPRINT.md` — full product blueprint: data sources, consultant engine, scanner, daily rhythm, privacy rules. (`docs/BLUEPRINT-V1.md` is the earlier draft.)
+- `research/FEATURE-RESEARCH.md` — research behind the feature roadmap: which analytics actually change decisions, and which to skip.
+- `skill/` — the AI consultant playbook: operating rules for live vs imported data, reconciliation, advice framing, and tax-aware recommendations.
 - `templates/` — CSV import templates for holdings and cashflow.
 - `parsers/` — Python parsers for broker tradebooks, mutual fund statements, MF Central CAS, and bank statement PDFs.
 
